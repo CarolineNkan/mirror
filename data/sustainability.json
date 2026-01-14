@@ -1,0 +1,26 @@
+[
+  {
+    "loan_id": "LN-001",
+    "baseline_emissions_tco2": 120000,
+    "current_emissions_tco2": 98000,
+    "target_reduction_percent": 20,
+    "reporting_year": 2024,
+    "use_of_proceeds": "Renewable energy infrastructure"
+  },
+  {
+    "loan_id": "LN-002",
+    "baseline_emissions_tco2": 85000,
+    "current_emissions_tco2": 81000,
+    "target_reduction_percent": 15,
+    "reporting_year": 2024,
+    "use_of_proceeds": "Low-emission public transport expansion"
+  },
+  {
+    "loan_id": "LN-003",
+    "baseline_emissions_tco2": 60000,
+    "current_emissions_tco2": 45000,
+    "target_reduction_percent": 25,
+    "reporting_year": 2024,
+    "use_of_proceeds": "Energy-efficient building retrofits"
+  }
+]
